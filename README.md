@@ -1,5 +1,11 @@
 # gtex62-tech-hud
 
+> **⚠️ Retired — no longer maintained.**
+> This suite has been superseded by [`gtex62-tech-hud-e`](https://github.com/GTex62/gtex62-tech-hud-e),
+> the core-native rebuild running on [`gtex62-core`](https://github.com/GTex62/gtex62-core). This repository
+> stays up as-is — clone or download it freely — but it will receive no further commits, fixes, or releases.
+> New installs should start with `gtex62-tech-hud-e` instead.
+
 Conky suite focused on a **central clock** with layered visual elements, a **celestial volvelle ring**, and a bottom HUD for weather + status panels.
 
 ## Table of Contents
